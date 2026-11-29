@@ -43,6 +43,9 @@ CPU 上。不需要显卡，不需要网络，没有遥测。
 - **文件转写**：系统能播放的都可以——mp3、m4a、wav，以及装了
   [ffmpeg](https://ffmpeg.org/) 后的其他格式。
 
+录制窗口现在还能捕获**系统音频**（WASAPI loopback）——从扬声器出来的声音，而不仅
+是麦克风。可以选择麦克风、系统或两者，实时电平表会显示哪个来源真正听到了声音。
+
 每次识别都会存进本地数据库，之后可以搜索。
 
 ## 为什么离线
@@ -126,13 +129,13 @@ release 自带的 `SHA256SUMS.txt`，所以 `scoop update` 会自己拿到新版
 
 基础地址：<https://voxspica.com/#download>
 
-- <img src="https://flagcdn.com/16x12/gb.png" width="16" alt="GB"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-en-setup.exe"><code>VoxSpica-0.2.1-en-setup.exe</code></a> — English, 86.6 MB
-- <img src="https://flagcdn.com/16x12/ru.png" width="16" alt="RU"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-ru-setup.exe"><code>VoxSpica-0.2.1-ru-setup.exe</code></a> — Русский, 91.3 MB
-- <img src="https://flagcdn.com/16x12/de.png" width="16" alt="DE"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-de-setup.exe"><code>VoxSpica-0.2.1-de-setup.exe</code></a> — Deutsch, 91.5 MB
-- <img src="https://flagcdn.com/16x12/fr.png" width="16" alt="FR"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-fr-setup.exe"><code>VoxSpica-0.2.1-fr-setup.exe</code></a> — Français, 87.8 MB
-- <img src="https://flagcdn.com/16x12/es.png" width="16" alt="ES"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-es-setup.exe"><code>VoxSpica-0.2.1-es-setup.exe</code></a> — Español, 85.4 MB
-- <img src="https://flagcdn.com/16x12/it.png" width="16" alt="IT"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-it-setup.exe"><code>VoxSpica-0.2.1-it-setup.exe</code></a> — Italiano, 94.8 MB
-- <img src="https://flagcdn.com/16x12/cn.png" width="16" alt="CN"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-zh-setup.exe"><code>VoxSpica-0.2.1-zh-setup.exe</code></a> — 简体中文, 89.5 MB
+- <img src="https://flagcdn.com/16x12/gb.png" width="16" alt="GB"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-en-setup.exe"><code>VoxSpica-0.2.2-en-setup.exe</code></a> — English, 86.6 MB
+- <img src="https://flagcdn.com/16x12/ru.png" width="16" alt="RU"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-ru-setup.exe"><code>VoxSpica-0.2.2-ru-setup.exe</code></a> — Русский, 91.3 MB
+- <img src="https://flagcdn.com/16x12/de.png" width="16" alt="DE"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-de-setup.exe"><code>VoxSpica-0.2.2-de-setup.exe</code></a> — Deutsch, 91.5 MB
+- <img src="https://flagcdn.com/16x12/fr.png" width="16" alt="FR"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-fr-setup.exe"><code>VoxSpica-0.2.2-fr-setup.exe</code></a> — Français, 87.8 MB
+- <img src="https://flagcdn.com/16x12/es.png" width="16" alt="ES"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-es-setup.exe"><code>VoxSpica-0.2.2-es-setup.exe</code></a> — Español, 85.4 MB
+- <img src="https://flagcdn.com/16x12/it.png" width="16" alt="IT"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-it-setup.exe"><code>VoxSpica-0.2.2-it-setup.exe</code></a> — Italiano, 94.8 MB
+- <img src="https://flagcdn.com/16x12/cn.png" width="16" alt="CN"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-zh-setup.exe"><code>VoxSpica-0.2.2-zh-setup.exe</code></a> — 简体中文, 89.5 MB
 
 这份列表写的是某一个版本，出了新版本就会替换。便携版压缩包故意不放进来：它在
 Releases 里，而且当你要的界面语言不在上面这份列表里时，它才是对的选择。旗帜
@@ -147,13 +150,13 @@ Releases 里，而且当你要的界面语言不在上面这份列表里时，�
 ### Ubuntu / Debian
 
 **Ubuntu 22.04** 和 **24.04**（以及 Debian 12 及更新版本）有原生安装包
-`voxspica_0.2.1_amd64.deb`。它是 release 里的资产，不在上面的列表里。下载后：
+`voxspica_0.2.2_amd64.deb`。它是 release 里的资产，不在上面的列表里。下载后：
 
 ```bash
-sudo dpkg -i voxspica_0.2.1_amd64.deb
+sudo dpkg -i voxspica_0.2.2_amd64.deb
 ```
 
-或包管理器：`sudo apt install ./voxspica_0.2.1_amd64.deb`。识别模型不在
+或包管理器：`sudo apt install ./voxspica_0.2.2_amd64.deb`。识别模型不在
 `.deb` 里；首次启动时选择语言并下载模型，与 Windows 相同。
 
 ## 第一次运行

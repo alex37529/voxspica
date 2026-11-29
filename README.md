@@ -43,6 +43,11 @@ It works two ways:
 - **File transcription** for anything the system can play — mp3, m4a, wav, and
   others if you have [ffmpeg](https://ffmpeg.org/) on the path.
 
+The recording window can also capture **system audio** (WASAPI loopback) — the
+sound coming out of your speakers, not only the microphone. Choose Microphone,
+System, or both, and a live level meter shows which source is actually hearing
+sound.
+
 Every recognition is stored in a local database you can search later.
 
 ## Why offline
@@ -131,13 +136,13 @@ manifest reads the checksum from the release's own `SHA256SUMS.txt`, so
 
 Base URL: <https://voxspica.com/#download>
 
-- <img src="https://flagcdn.com/16x12/gb.png" width="16" alt="GB"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-en-setup.exe"><code>VoxSpica-0.2.1-en-setup.exe</code></a> — English, 86.6 MB
-- <img src="https://flagcdn.com/16x12/ru.png" width="16" alt="RU"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-ru-setup.exe"><code>VoxSpica-0.2.1-ru-setup.exe</code></a> — Russian, 91.3 MB
-- <img src="https://flagcdn.com/16x12/de.png" width="16" alt="DE"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-de-setup.exe"><code>VoxSpica-0.2.1-de-setup.exe</code></a> — German, 91.5 MB
-- <img src="https://flagcdn.com/16x12/fr.png" width="16" alt="FR"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-fr-setup.exe"><code>VoxSpica-0.2.1-fr-setup.exe</code></a> — French, 87.8 MB
-- <img src="https://flagcdn.com/16x12/es.png" width="16" alt="ES"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-es-setup.exe"><code>VoxSpica-0.2.1-es-setup.exe</code></a> — Spanish, 85.4 MB
-- <img src="https://flagcdn.com/16x12/it.png" width="16" alt="IT"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-it-setup.exe"><code>VoxSpica-0.2.1-it-setup.exe</code></a> — Italian, 94.8 MB
-- <img src="https://flagcdn.com/16x12/cn.png" width="16" alt="CN"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.1-zh-setup.exe"><code>VoxSpica-0.2.1-zh-setup.exe</code></a> — Chinese, 89.5 MB
+- <img src="https://flagcdn.com/16x12/gb.png" width="16" alt="GB"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-en-setup.exe"><code>VoxSpica-0.2.2-en-setup.exe</code></a> — English, 86.6 MB
+- <img src="https://flagcdn.com/16x12/ru.png" width="16" alt="RU"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-ru-setup.exe"><code>VoxSpica-0.2.2-ru-setup.exe</code></a> — Russian, 91.3 MB
+- <img src="https://flagcdn.com/16x12/de.png" width="16" alt="DE"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-de-setup.exe"><code>VoxSpica-0.2.2-de-setup.exe</code></a> — German, 91.5 MB
+- <img src="https://flagcdn.com/16x12/fr.png" width="16" alt="FR"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-fr-setup.exe"><code>VoxSpica-0.2.2-fr-setup.exe</code></a> — French, 87.8 MB
+- <img src="https://flagcdn.com/16x12/es.png" width="16" alt="ES"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-es-setup.exe"><code>VoxSpica-0.2.2-es-setup.exe</code></a> — Spanish, 85.4 MB
+- <img src="https://flagcdn.com/16x12/it.png" width="16" alt="IT"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-it-setup.exe"><code>VoxSpica-0.2.2-it-setup.exe</code></a> — Italian, 94.8 MB
+- <img src="https://flagcdn.com/16x12/cn.png" width="16" alt="CN"> <a href="https://voxspica.com/downloads/VoxSpica-0.2.2-zh-setup.exe"><code>VoxSpica-0.2.2-zh-setup.exe</code></a> — Chinese, 89.5 MB
 
 The list names one version and is replaced when a new one is published. The
 portable archive is deliberately not in it — that one is in the release, and it
@@ -155,15 +160,15 @@ still work, only the pictures disappear.
 
 ### Ubuntu / Debian
 
-A native `voxspica_0.2.1_amd64.deb` for **Ubuntu 22.04** and **24.04** (and
-Debian 12 and later). It is a [release asset](https://github.com/alex37529/voxspica/releases/tag/v0.2.1),
+A native `voxspica_0.2.2_amd64.deb` for **Ubuntu 22.04** and **24.04** (and
+Debian 12 and later). It is a [release asset](https://github.com/alex37529/voxspica/releases/tag/v0.2.2),
 not in the list above. Download it, then:
 
 ```bash
-sudo dpkg -i voxspica_0.2.1_amd64.deb
+sudo dpkg -i voxspica_0.2.2_amd64.deb
 ```
 
-or from a package manager: `sudo apt install ./voxspica_0.2.1_amd64.deb`.
+or from a package manager: `sudo apt install ./voxspica_0.2.2_amd64.deb`.
 The recognition model is not inside the `.deb`; on first launch pick a
 language and download a model, same as on Windows.
 
