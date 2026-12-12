@@ -135,7 +135,21 @@ scoop install voxspica
 берёт контрольную сумму из `SHA256SUMS.txt` самого релиза, поэтому
 `scoop update` подхватывает новую версию сам.
 
-### Семь установщиков
+Если вы используете [winget](https://github.com/microsoft/winget-cli):
+
+`powershell
+winget install -e --id Alex37529.VoxSpica
+`
+
+Обновление:
+
+`powershell
+winget upgrade -e --id Alex37529.VoxSpica
+`
+
+Манифест сверяет сумму с SHA256SUMS.txt релиза.
+
+\n\n### Семь установщиков
 
 Базовый адрес: <https://voxspica.com/#download>
 

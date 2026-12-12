@@ -135,7 +135,21 @@ Instala el archivo portátil y deja `voxspica` en el PATH. El manifiesto lee la
 suma de comprobación del propio `SHA256SUMS.txt` de la versión, así que
 `scoop update` recoge las versiones nuevas por su cuenta.
 
-### Los siete instaladores
+Si ya usas [winget](https://github.com/microsoft/winget-cli):
+
+`powershell
+winget install -e --id Alex37529.VoxSpica
+`
+
+Actualizaciones:
+
+`powershell
+winget upgrade -e --id Alex37529.VoxSpica
+`
+
+El manifiesto lee la suma de comprobación del SHA256SUMS.txt del lanzamiento.
+
+\n\n### Los siete instaladores
 
 Dirección base: <https://voxspica.com/#download>
 

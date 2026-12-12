@@ -125,6 +125,22 @@ scoop install voxspica
 它安装的是便携版，并把 `voxspica` 加进 PATH。清单的校验和取自该版本
 release 自带的 `SHA256SUMS.txt`，所以 `scoop update` 会自己拿到新版本。
 
+### Winget
+
+如果你已使用 [winget](https://github.com/microsoft/winget-cli)：
+
+`powershell
+winget install -e --id Alex37529.VoxSpica
+`
+
+更新：
+
+`powershell
+winget upgrade -e --id Alex37529.VoxSpica
+`
+
+清单会校验发布版 SHA256SUMS.txt 中的哈希。
+
 ### 七个安装包
 
 基础地址：<https://voxspica.com/#download>

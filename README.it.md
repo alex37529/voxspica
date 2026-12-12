@@ -135,6 +135,22 @@ Installa l'archivio portatile e mette `voxspica` nel PATH. Il manifest legge
 il checksum dal `SHA256SUMS.txt` della release, così `scoop update` prende da
 solo le versioni nuove.
 
+### Winget
+
+Se usi già [winget](https://github.com/microsoft/winget-cli):
+
+`powershell
+winget install -e --id Alex37529.VoxSpica
+`
+
+Aggiornamenti:
+
+`powershell
+winget upgrade -e --id Alex37529.VoxSpica
+`
+
+Il manifesto legge il checksum dal SHA256SUMS.txt della release.
+
 ### I sette installer
 
 Indirizzo base: <https://voxspica.com/#download>
